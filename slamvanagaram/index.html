@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SLAM Lifestyle and Fitness Studio - Premium Gym in Vanagaram</title>
+    <!-- Google Fonts: Outfit for Heading, Inter for Body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <!-- Intro Logo Animation Overlay -->
+    <div class="intro-loader">
+        <img src="imags/slamvlogo.PNG" alt="Slam Lifestyle and Fitness Studio Logo" class="intro-logo">
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-brand">
+                <img src="imags/slamvlogo.PNG" alt="Slam Logo Drop" class="nav-logo">
+            </a>
+            <ul class="nav-links">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#combos" class="nav-link">Combo Offers</a></li>
+                <li><a href="#pt-packages" class="nav-link">Trainers</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="menu-trigger">
+                <span class="menu-text">MENU</span>
+                <div class="hamburger">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero">
+        <div class="hero-bg" style="background-image: url('imags/rehab.jpeg');"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-headline">Train Hard. <br><span class="text-red">Stay Strong.</span></h1>
+            <p class="hero-subtext">Premium fitness experience designed for results.</p>
+            <a href="#combos" class="btn btn-primary hero-btn">Join The Elite</a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-container">
+            <div class="about-text section-fade-up">
+                <h2 class="section-title">Welcome to <span class="text-red">SLAM VANAGARAM</span></h2>
+                <p class="about-description">
+                    We are a premium, results-driven fitness gym dedicated to strength, endurance, and absolute transformation. 
+                    At SLAM Lifestyle and Fitness Studio, we believe in pushing limits. With top-tier equipment, an intense atmosphere, 
+                    and a community of driven individuals, you don't just train—you evolve.
+                </p>
+                <div class="about-features">
+                    <div class="feature-item">
+                        <span class="feature-number">100+</span>
+                        <span class="feature-label">Outlets in Tamil Nadu</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-number">365</span>
+                        <span class="feature-label">Days Open</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-number">100%</span>
+                        <span class="feature-label">Certified Trainers</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Facility Visual Section -->
+    <div class="facility-parallax">
+        <div class="facility-bg" style="background-image: url('imags/slamshop.jpeg');"></div>
+        <div class="facility-overlay"></div>
+        <div class="facility-content section-fade-up">
+            <h2 class="facility-title">OUR STUDIO. <span class="text-red">YOUR ARENA.</span></h2>
+            <p class="facility-subtitle">Open 365 Days. 5:30 AM - 12:00 AM</p>
+        </div>
+    </div>
+
+
+    <!-- Services Section (Horizontal Scroll via GSAP) -->
+    <section id="services" class="services">
+        <h2 class="section-title text-center section-fade-up">Our <span class="text-red">Services</span></h2>
+        <div class="services-wrapper">
+            <div class="services-track">
+                
+                <!-- Card 1: Steam Bath -->
+                <div class="service-card">
+                    <div class="service-img" style="background-image: url('imags/slavegym.webp');"></div>
+                    <div class="service-content">
+                        <h3>Steam Bath</h3>
+                        <p>Experience the ultimate recovery. Our premium steam therapy relaxes muscle tissue, improves circulation, and flushes out toxins after an intense workout at SLAM.</p>
+                    </div>
+                </div>
+
+                <!-- Card 2: Rehab Workout -->
+                <div class="service-card">
+                    <div class="service-img" style="background-image: url('imags/Bumstead_.jpg');"></div>
+                    <div class="service-content">
+                        <h3>Rehab Workout</h3>
+                        <p>Our medically-informed rehab programs use corrective exercises to restore mobility and strength, ensuring you recover safely and return to the gym with absolute confidence.</p>
+                    </div>
+                </div>
+
+                <!-- Card 3: Diet Consultation -->
+                <div class="service-card">
+                    <div class="service-img" style="background-image: url('imags/diet slam.jpg');"></div>
+                    <div class="service-content">
+                        <h3>Diet Consultation</h3>
+                        <p>Achieve your goals faster with scientific nutritional planning. Our experts provide personalized meal charts and lifestyle coaching tailored to your specific performance needs.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Combo Offers Section -->
+    <section id="combos" class="combos">
+        <h2 class="section-title text-center section-fade-up">Premium <span class="text-red">Combo Offers</span></h2>
+        <p class="section-subtitle text-center section-fade-up">All Memberships Include: Workout Chart, General Trainer, Steam Bath & Locker. (One-time Reg. Fee ₹1000)</p>
+        
+        <div class="combo-grid">
+            
+            <div class="combo-card">
+                <div class="combo-card-bg" style="background-image: url('imags/card_bg_red.png');"></div>
+                <div class="combo-card-content">
+                    <h4>Monthly</h4>
+                    <div class="combo-price">₹3,500</div>
+                    <p class="combo-desc">Perfect for those getting started with SLAM.</p>
+                    <a href="https://wa.me/917090974949?text=Hello,%20I%20am%20interested%20in%20the%20Monthly%20Combo%20Offer%20for%20%E2%82%B93,500" target="_blank" class="btn btn-outline">Select Plan</a>
+                </div>
+            </div>
+
+            <div class="combo-card">
+                <div class="combo-card-bg" style="background-image: url('imags/card_bg_red.png');"></div>
+                <div class="combo-card-content">
+                    <h4>3 Months</h4>
+                    <div class="combo-price">₹7,500</div>
+                    <p class="combo-desc">Commit to your short-term transformation goals.</p>
+                    <a href="https://wa.me/917090974949?text=Hello,%20I%20am%20interested%20in%20the%203%20Months%20Combo%20Offer%20for%20%E2%82%B97,500" target="_blank" class="btn btn-outline">Select Plan</a>
+                </div>
+            </div>
+
+            <div class="combo-card popular-combo">
+                <div class="popular-badge">Most Popular</div>
+                <div class="combo-card-bg" style="background-image: url('imags/card_bg_red.png');"></div>
+                <div class="combo-card-content">
+                    <h4>6 Months</h4>
+                    <div class="combo-price">₹12,000</div>
+                    <p class="combo-desc">Serious dedication for serious lasting results.</p>
+                    <a href="https://wa.me/917090974949?text=Hello,%20I%20am%20interested%20in%20the%206%20Months%20Combo%20Offer%20for%20%E2%82%B912,000" target="_blank" class="btn btn-primary">Select Plan</a>
+                </div>
+            </div>
+
+            <div class="combo-card">
+                <div class="combo-card-bg" style="background-image: url('imags/card_bg_red.png');"></div>
+                <div class="combo-card-content">
+                    <h4>12 Months</h4>
+                    <div class="combo-price">₹17,000</div>
+                    <p class="combo-desc">Become part of the SLAM lifestyle permanently.</p>
+                    <a href="https://wa.me/917090974949?text=Hello,%20I%20am%20interested%20in%20the%2012%20Months%20Combo%20Offer%20for%20%E2%82%B917,000" target="_blank" class="btn btn-outline">Select Plan</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="discounts-banner section-fade-up">
+            <span class="discount-pill">15% Off Student</span>
+            <span class="discount-pill">10% Off Couple</span>
+            <span class="discount-pill">15% Off Social Package</span>
+        </div>
+    </section>
+    
+    <!-- Transformation Section -->
+    <section id="transformation" class="transformation combos">
+        <h2 class="section-title text-center section-fade-up">Elite <span class="text-red">Transformation</span></h2>
+        <p class="section-subtitle text-center section-fade-up">Intensive programs for those who demand absolute results.</p>
+        
+        <div class="combo-grid">
+            <div class="combo-card">
+                <div class="combo-card-bg" style="background-image: url('imags/card_bg_red.png');"></div>
+                <div class="combo-card-content">
+                    <h4>45 Days</h4>
+                    <div class="combo-price">₹45,000*</div>
+                    <p class="combo-desc">Kickstart your physical revolution with an intense 45-day program.</p>
+                    <a href="https://wa.me/917090974949?text=Hello,%20I%20am%20interested%20in%20the%2045%20Days%20Transformation%20Package" target="_blank" class="btn btn-outline">Select Plan</a>
+                </div>
+            </div>
+
+            <div class="combo-card popular-combo">
+                <div class="popular-badge">High Impact</div>
+                <div class="combo-card-bg" style="background-image: url('imags/card_bg_red.png');"></div>
+                <div class="combo-card-content">
+                    <h4>90 Days</h4>
+                    <div class="combo-price">₹85,000*</div>
+                    <p class="combo-desc">The ultimate transformation. Science-backed, results-guaranteed.</p>
+                    <a href="https://wa.me/917090974949?text=Hello,%20I%20am%20interested%20in%20the%2090%20Days%20Transformation%20Package" target="_blank" class="btn btn-primary">Select Plan</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Personal Trainer Section -->
+    <section id="pt-packages" class="pt-packages combos">
+        <h2 class="section-title text-center section-fade-up">Personal Trainer <span class="text-red">Packages</span></h2>
+        <p class="section-subtitle text-center section-fade-up">Elevate your results with dedicated one-on-one coaching.</p>
+        
+        <div class="combo-grid">
+            
+            <div class="combo-card">
+                <div class="combo-card-bg" style="background-image: url('imags/card_bg_red.png');"></div>
+                <div class="combo-card-content">
+                    <h4>Regular</h4>
+                    <div class="pt-price">12 Sessions: <span class="text-white">₹7,000*</span></div>
+                    <div class="pt-price">24 Sessions: <span class="text-white">₹10,000*</span></div>
+                    <p class="combo-desc">Solid foundation with professional guidance.</p>
+                    <a href="https://wa.me/917090974949?text=Hello,%20I%20am%20interested%20in%20the%20Regular%20Personal%20Trainer%20Package" target="_blank" class="btn btn-outline pt-btn">Select Plan</a>
+                </div>
+            </div>
+
+            <div class="combo-card">
+                <div class="combo-card-bg" style="background-image: url('imags/card_bg_red.png');"></div>
+                <div class="combo-card-content">
+                    <h4>Senior</h4>
+                    <div class="pt-price">12 Sessions: <span class="text-white">₹8,000*</span></div>
+                    <div class="pt-price">24 Sessions: <span class="text-white">₹15,000*</span></div>
+                    <p class="combo-desc">Experienced trainers for advanced routines.</p>
+                    <a href="https://wa.me/917090974949?text=Hello,%20I%20am%20interested%20in%20the%20Senior%20Personal%20Trainer%20Package" target="_blank" class="btn btn-outline pt-btn">Select Plan</a>
+                </div>
+            </div>
+
+            <div class="combo-card popular-combo">
+                <div class="popular-badge">High Demand</div>
+                <div class="combo-card-bg" style="background-image: url('imags/card_bg_red.png');"></div>
+                <div class="combo-card-content">
+                    <h4>Top</h4>
+                    <div class="pt-price">12 Sessions: <span class="text-white">₹12,000*</span></div>
+                    <div class="pt-price">24 Sessions: <span class="text-white">₹20,000*</span></div>
+                    <p class="combo-desc">Elite coaching for serious athletes.</p>
+                    <a href="https://wa.me/917090974949?text=Hello,%20I%20am%20interested%20in%20the%20Top%20Personal%20Trainer%20Package" target="_blank" class="btn btn-primary pt-btn">Select Plan</a>
+                </div>
+            </div>
+
+            <div class="combo-card">
+                <div class="combo-card-bg" style="background-image: url('imags/card_bg_red.png');"></div>
+                <div class="combo-card-content">
+                    <h4>Premium</h4>
+                    <div class="pt-price">12 Sessions: <span class="text-white">₹15,000*</span></div>
+                    <div class="pt-price">24 Sessions: <span class="text-white">₹25,500*</span></div>
+                    <p class="combo-desc">The ultimate personalized fitness experience.</p>
+                    <a href="https://wa.me/917090974949?text=Hello,%20I%20am%20interested%20in%20the%20Premium%20Personal%20Trainer%20Package" target="_blank" class="btn btn-outline pt-btn">Select Plan</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="discounts-banner section-fade-up" style="margin-bottom: 15px;">
+            <span class="discount-pill">15% Off on 3 Months PT (Off-Peak Hours: 11 AM - 4 PM)</span>
+        </div>
+        <p class="pt-disclaimer section-fade-up text-center" style="margin-bottom: 40px;">*T&C Apply. Government taxes as applicable.</p>
+
+        <div class="combo-grid section-fade-up">
+            <!-- Online Training -->
+            <div class="combo-card">
+                <div class="combo-card-bg" style="background-image: url('imags/card_bg_red.png');"></div>
+                <div class="combo-card-content">
+                    <h4>Online Training</h4>
+                    <div class="pt-price">12 Sessions (30 Days): <span class="text-white">₹8,000*</span></div>
+                    <div class="pt-price">24 Sessions (30 Days): <span class="text-white">₹15,000*</span></div>
+                    <p class="combo-desc">Expert coaching remotely from wherever you are.</p>
+                    <a href="https://wa.me/917090974949?text=Hello,%20I%20am%20interested%20in%20the%20Online%20Training%20Package" target="_blank" class="btn btn-outline pt-btn">Select Plan</a>
+                </div>
+            </div>
+
+            <!-- Home Visit -->
+            <div class="combo-card">
+                <div class="combo-card-bg" style="background-image: url('imags/card_bg_red.png');"></div>
+                <div class="combo-card-content">
+                    <h4>Home Visit</h4>
+                    <div class="pt-price">12 Sessions (30 Days): <span class="text-white">₹12,000*</span></div>
+                    <div class="pt-price">24 Sessions (45 Days): <span class="text-white">₹20,000*</span></div>
+                    <p class="combo-desc">Premium personal training brought directly to your door.</p>
+                    <a href="https://wa.me/917090974949?text=Hello,%20I%20am%20interested%20in%20the%20Home%20Visit%20Package" target="_blank" class="btn btn-outline pt-btn">Select Plan</a>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Additional Assessment Banner -->
+    <div class="section-fade-up" style="max-width: 1400px; margin: 0 auto 80px auto; padding: 0 5%;">
+        <div style="background-color: var(--darker-bg); border: 2px solid rgba(230,25,43,0.3); border-radius: 12px; padding: 40px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+            <h3 style="color: var(--primary-red); font-family: var(--font-heading); font-size: 1.8rem; margin-bottom: 15px;">Also Available</h3>
+            <p style="color: var(--light-text); font-size: 1.3rem;">Body Analysis, Fitness Test, &amp; Outer Body Test</p>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <footer id="contact" class="contact">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2 class="section-title">Get In <span class="text-red">Touch</span></h2>
+                <div class="contact-details">
+                    <p><strong>Location:</strong> Vanagaram, Landmark: Opposite Fish Market</p>
+                    <p><strong>Timing:</strong> 5:30 AM to 12:00 AM (365 Days Open)</p>
+                    <p><strong>Phone:</strong> <a href="tel:+917090974949" class="contact-link">+91 7090974949</a> / <a href="tel:+917090975959" class="contact-link">+91 7090975959</a></p>
+                    <p><strong>Feedback:</strong> <a href="https://wa.me/919600009940" target="_blank" class="contact-link">+91 9600009940</a></p>
+                    <p><strong>Email:</strong> <a href="mailto:slam.vanagaram@gmail.com" class="contact-link">slam.vanagaram@gmail.com</a></p>
+                    <p><strong>Instagram:</strong> <a href="https://instagram.com/slam_vanagaram" target="_blank" class="contact-link">@slam_vanagaram</a></p>
+                </div>
+            </div>
+            <div class="contact-form-container">
+                <div class="contact-form">
+                    <h3>Send us a Message</h3>
+                    <p>Have feedback or questions? Send directly to our support team.</p>
+                    <form id="feedbackForm">
+                        <textarea id="feedbackMessage" rows="5" placeholder="Write your message here..." required></textarea>
+                        <button type="submit" class="btn btn-primary">Send via WhatsApp</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SLAM Lifestyle and Fitness Studio (Vanagaram). All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- GSAP Libraries via CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
